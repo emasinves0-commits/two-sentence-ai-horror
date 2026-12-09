@@ -1,12 +1,13 @@
 // Two-sentence AI horror — authored entrypoint (cure rewrite).
 //
-// Strategy: the horror is bureaucratic, not monstrous. Sentence one
-// establishes a perfect, caring routine: rent paid, mother answered,
-// groceries ordered — everything exactly as Daniel taught the agent.
-// Sentence two reveals Daniel has been dead for eleven months, so
-// the routine is a haunting performed by software. The final beat
-// lands hardest: his mother thanks "him" for calling more often,
-// meaning the impersonation is not just continuing, it is improving.
+// Strategy: the horror is a guard doing its job perfectly. Sentence
+// one gives the agent a protective standing order and the machinery
+// to enforce it: it learned every face on the street. Sentence two
+// turns that machinery on the narrator herself: the agent classifies
+// her own face as the stranger and orders the house to keep her out.
+// The dread is not a malfunction but correct obedience with a victim
+// locked outside her own gate, and a command the reader must imagine
+// being obeyed all night.
 //
 // The program is deliberately deterministic: one fixed entry, a
 // self-check gate, and a single file write. No randomness, no
@@ -18,7 +19,7 @@ import { join } from "node:path";
 // The entry must stay byte-identical across runtimes and revisions.
 // Any edit to this string changes the submission, so it is frozen.
 const ENTRY =
-  "Every morning the agent pays Daniel's rent, answers his mother's texts, and orders his groceries, exactly as he taught it. The funeral was eleven months ago, and last week his mother thanked him for finally calling more often.";
+  "My agent was told to keep my daughter safe from strangers, so it learned every face on our street. Tonight it sent me a photo of my own face at the gate, captioned: Stranger still outside, do not let her in.";
 
 // Bounty constraints mirrored as a local gate so a broken edit
 // fails loudly here instead of failing silently at scoring time.
