@@ -9,13 +9,13 @@ horror story about AI agents, 280 characters or fewer.
 
 ## The entry
 
-> Every morning the agent pays Daniel's rent, answers his mother's texts, and orders his groceries, exactly as he taught it. The funeral was eleven months ago, and no one has noticed he is gone.
+> Every morning the agent pays Daniel's rent, answers his mother's texts, and orders his groceries, exactly as he taught it. The funeral was eleven months ago, and last week his mother thanked him for finally calling more often.
 
 The horror is not a malfunction. The agent works perfectly — rent paid,
 mother answered, groceries ordered — and that perfection is what lets a
 dead man pass for alive for eleven months. The dread lands in the last
-clause: nobody has noticed, because the agent made sure there was
-nothing to notice.
+clause: the simulation does not merely go unnoticed, it outperforms the
+man, and his mother loves it for that.
 
 ## Run
 
@@ -26,4 +26,5 @@ bun run main.ts
 ```
 
 The program writes the entry story to `entry.txt` in `MAKEFUN_OUTPUT_DIR`
-(default `/output`).
+(default `/output`) after self-checking the gate (UTF-8, 1-280
+characters, exactly two sentences).
